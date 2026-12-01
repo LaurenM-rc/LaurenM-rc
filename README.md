@@ -22,7 +22,6 @@ Olá, eu sou a Lauren! Estudo desenvolvimento de sistemas e estou construindo me
 - 🔐 **Aspirante a Profissional de Cibersegurança**, com foco em segurança da informação
 - 🤝 Participo de projetos acadêmicos de tecnologia e segurança da informação
 - 💼 **Em busca de estágio** para evoluir tecnicamente e contribuir com projetos reais
-- 📍 Andirá – PR, Brasil
 
 ---
 
